@@ -1,0 +1,472 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PackLux | Embalagens Personalizadas para Food Service</title>
+    <meta
+      name="description"
+      content="Embalagens personalizadas premium para food service."
+    />
+    <meta
+      name="keywords"
+      content="embalagens personalizadas, food service, delivery"
+    />
+    <meta name="author" content="PackLux" />
+    <meta name="robots" content="index,follow" />
+    <meta name="theme-color" content="#0F172A" />
+    <meta property="og:title" content="PackLux - Embalagens Personalizadas" />
+    <meta
+      property="og:description"
+      content="Embalagens premium para fortalecer sua marca."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <link rel="icon" href="../assets/PACKLUX.jpg" type="image/jpeg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="preload"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+      as="style"
+      onload="
+        this.onload = null;
+        this.rel = 'stylesheet';
+      "
+    />
+    <noscript
+      ><link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css"
+    /></noscript>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header" id="inicio">
+      <div class="container header-content">
+        <a href="#inicio" class="logo">Pack<span>Lux</span></a>
+        <nav class="menu">
+          <a href="#inicio">Início</a>
+          <a href="#produtos">Produtos</a>
+          <a href="#pedidos">Pedido</a>
+          <a href="#admin">ERP Admin</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <div class="header-actions">
+          <a
+            href="https://wa.me/5541995473614"
+            target="_blank"
+            class="whatsapp-btn"
+            rel="noreferrer"
+            ><i class="fab fa-whatsapp"></i> Comercial</a
+          >
+          <button
+            type="button"
+            class="cart-icon"
+            onclick="toggleCart()"
+            aria-label="Abrir carrinho"
+          >
+            <i class="fas fa-shopping-cart"></i><span id="cart-count">0</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-content">
+          <span class="badge"
+            >Operação comercial com pedido, estoque e CRM em uma única
+            tela</span
+          >
+          <h1>
+            Venda embalagens personalizadas com pedido de compra estruturado e
+            gestão administrativa integrada.
+          </h1>
+          <p>
+            O site agora registra carrinho, converte em pedido, atualiza
+            estoque, consolida vendas e mantém um CRM operacional para
+            acompanhamento pelo admin.
+          </p>
+          <div class="hero-buttons">
+            <a href="#produtos" class="btn">Comprar Agora</a>
+            <a href="#admin" class="btn-outline">Abrir ERP</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <h3 id="hero-orders">0</h3>
+              <p>Pedidos</p>
+            </div>
+            <div>
+              <h3 id="hero-revenue">R$ 0,00</h3>
+              <p>Faturamento</p>
+            </div>
+            <div>
+              <h3 id="hero-customers">0</h3>
+              <p>Clientes</p>
+            </div>
+          </div>
+          <div class="hero-panel">
+            <div class="hero-panel-card">
+              <span>Fluxo comercial</span>
+              <strong>Catálogo > Carrinho > Pedido > Produção</strong>
+              <p>
+                Captação pronta para operação comercial e acompanhamento
+                interno.
+              </p>
+            </div>
+            <div class="hero-panel-card">
+              <span>Visão do admin</span>
+              <strong>Estoque, vendas, pedidos e relacionamento</strong>
+              <p>
+                Todos os dados ficam persistidos localmente no navegador via
+                LocalStorage.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="diferenciais" class="features">
+        <div class="container features-grid">
+          <div class="feature">
+            <i class="fa-solid fa-file-invoice-dollar"></i>
+            <h3>Pedido de Compra</h3>
+            <p>
+              Checkout com dados empresariais, entrega e observações comerciais.
+            </p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-boxes-stacked"></i>
+            <h3>Controle de Estoque</h3>
+            <p>Baixa automática no estoque a cada pedido aprovado.</p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-chart-line"></i>
+            <h3>Painel de Vendas</h3>
+            <p>Indicadores de receita, ticket médio e pedidos em aberto.</p>
+          </div>
+          <div class="feature">
+            <i class="fa-solid fa-address-book"></i>
+            <h3>CRM Operacional</h3>
+            <p>
+              Clientes, último pedido, volume comprado e status de
+              relacionamento.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section id="produtos" class="products">
+        <div class="container">
+          <div class="section-title">
+            <span>CATÁLOGO</span>
+            <h2>Produtos Prontos para Venda</h2>
+            <p>
+              Pesquise, adicione ao carrinho e envie o pedido com informações
+              completas para atendimento.
+            </p>
+          </div>
+          <div class="catalog-toolbar">
+            <label class="search-field" for="search">
+              <i class="fas fa-search"></i>
+              <input
+                id="search"
+                type="search"
+                placeholder="Buscar por produto, categoria ou aplicação"
+              />
+            </label>
+            <div class="toolbar-summary">
+              <strong id="inventory-summary">0 SKUs ativos</strong>
+              <span id="low-stock-summary">0 com estoque baixo</span>
+            </div>
+          </div>
+          <div id="product-grid" class="product-grid"></div>
+        </div>
+      </section>
+
+      <section id="pedidos" class="purchase-section">
+        <div class="container purchase-layout">
+          <div class="purchase-copy">
+            <div class="section-title left">
+              <span>PEDIDO DE COMPRA</span>
+              <h2>Feche o pedido com dados corporativos completos</h2>
+              <p>
+                O formulário comercial fica sincronizado com o carrinho e gera
+                um pedido interno para o admin.
+              </p>
+            </div>
+            <ul class="purchase-list">
+              <li>Identificação da empresa e responsável pela compra</li>
+              <li>Canal de contato para pós-venda e CRM</li>
+              <li>Informações de entrega, prazo e observações</li>
+              <li>Status interno para separação, faturamento e expedição</li>
+            </ul>
+            <button type="button" class="btn-secondary" onclick="toggleCart()">
+              Revisar Carrinho e Finalizar
+            </button>
+          </div>
+          <form id="quick-order-form" class="quick-order-card">
+            <h3>Pré-cadastro comercial</h3>
+            <div class="form-grid">
+              <label
+                ><span>Empresa</span><input name="company" type="text" required
+              /></label>
+              <label
+                ><span>Responsável</span
+                ><input name="customer" type="text" required
+              /></label>
+              <label
+                ><span>E-mail</span><input name="email" type="email" required
+              /></label>
+              <label
+                ><span>WhatsApp</span><input name="phone" type="tel" required
+              /></label>
+              <label
+                ><span>CNPJ</span><input name="document" type="text"
+              /></label>
+              <label
+                ><span>Prazo desejado</span
+                ><input name="deadline" type="text" placeholder="Ex.: 15 dias"
+              /></label>
+              <label class="full"
+                ><span>Endereço de entrega</span
+                ><input name="address" type="text" required
+              /></label>
+              <label class="full"
+                ><span>Observações</span
+                ><textarea
+                  name="notes"
+                  rows="4"
+                  placeholder="Tipo de personalização, volumes, restrições de entrega..."
+                ></textarea>
+              </label>
+            </div>
+            <button type="submit" class="btn">Salvar Dados do Pedido</button>
+            <p id="quick-order-feedback" class="form-feedback"></p>
+          </form>
+        </div>
+      </section>
+
+      <section id="admin" class="admin-section">
+        <div class="container">
+          <div class="section-title">
+            <span>ERP ADMIN</span>
+            <h2>Painel operacional de estoque, vendas, pedidos e CRM</h2>
+            <p>
+              Ambiente de gestão local para operação interna. Ideal para
+              protótipo funcional e validação do fluxo comercial.
+            </p>
+          </div>
+
+          <div class="stats-grid" id="stats-grid"></div>
+
+          <div class="admin-grid">
+            <article class="admin-card">
+              <div class="card-header">
+                <div>
+                  <span>Estoque</span>
+                  <h3>Controle por SKU</h3>
+                </div>
+                <button
+                  type="button"
+                  class="ghost-btn"
+                  onclick="restockAllProducts()"
+                >
+                  Repor Estoque Base
+                </button>
+              </div>
+              <div id="inventory-table" class="table-shell"></div>
+            </article>
+
+            <article class="admin-card">
+              <div class="card-header">
+                <div>
+                  <span>Pedidos</span>
+                  <h3>Fila comercial</h3>
+                </div>
+                <button
+                  type="button"
+                  class="ghost-btn"
+                  onclick="exportOrdersToWhatsApp()"
+                >
+                  Resumo no WhatsApp
+                </button>
+              </div>
+              <div id="orders-table" class="table-shell"></div>
+            </article>
+
+            <article class="admin-card">
+              <div class="card-header">
+                <div>
+                  <span>CRM</span>
+                  <h3>Relacionamento com clientes</h3>
+                </div>
+                <button
+                  type="button"
+                  class="ghost-btn"
+                  onclick="clearLeadBoard()"
+                >
+                  Limpar Leads
+                </button>
+              </div>
+              <div id="customers-table" class="table-shell"></div>
+            </article>
+
+            <article class="admin-card admin-form-card">
+              <div class="card-header">
+                <div>
+                  <span>Cadastro interno</span>
+                  <h3>Novo SKU / contato manual</h3>
+                </div>
+              </div>
+              <form id="admin-product-form" class="stack-form">
+                <label
+                  ><span>Produto</span><input name="name" type="text" required
+                /></label>
+                <label
+                  ><span>Categoria</span
+                  ><input name="category" type="text" required
+                /></label>
+                <label
+                  ><span>Preço</span
+                  ><input
+                    name="price"
+                    type="number"
+                    min="1"
+                    step="0.01"
+                    required
+                /></label>
+                <label
+                  ><span>Estoque</span
+                  ><input name="stock" type="number" min="0" step="1" required
+                /></label>
+                <label
+                  ><span>Imagem</span
+                  ><input name="image" type="url" placeholder="https://"
+                /></label>
+                <label
+                  ><span>Descrição</span
+                  ><textarea name="description" rows="3" required></textarea>
+                </label>
+                <button type="submit" class="btn-secondary">
+                  Cadastrar SKU
+                </button>
+                <p id="admin-product-feedback" class="form-feedback"></p>
+              </form>
+
+              <form id="newsletter-form" class="stack-form lead-form">
+                <h4>Captura CRM</h4>
+                <label
+                  ><span>E-mail do lead</span
+                  ><input name="email" type="email" required
+                /></label>
+                <label
+                  ><span>Nome / Empresa</span
+                  ><input name="name" type="text" required
+                /></label>
+                <button type="submit" class="ghost-btn solid">
+                  Adicionar ao CRM
+                </button>
+                <p id="newsletter-feedback" class="form-feedback"></p>
+              </form>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <div id="cart-modal" class="cart-modal" aria-hidden="true">
+        <div class="cart-header">
+          <div>
+            <span>Carrinho PackLux</span>
+            <h3>Pedido em montagem</h3>
+          </div>
+          <button
+            type="button"
+            class="close-cart"
+            onclick="toggleCart()"
+            aria-label="Fechar carrinho"
+          >
+            <i class="fas fa-xmark"></i>
+          </button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-summary">
+          <div class="summary-line">
+            <span>Total</span><strong id="cart-total-price">R$ 0,00</strong>
+          </div>
+          <div class="summary-line">
+            <span>Itens</span><strong id="cart-total-items">0</strong>
+          </div>
+        </div>
+        <form id="checkout-form" class="checkout-form">
+          <h4>Finalizar pedido</h4>
+          <label
+            ><span>Empresa</span><input name="company" type="text" required
+          /></label>
+          <label
+            ><span>Responsável</span
+            ><input name="customer" type="text" required
+          /></label>
+          <label
+            ><span>E-mail</span><input name="email" type="email" required
+          /></label>
+          <label
+            ><span>WhatsApp</span><input name="phone" type="tel" required
+          /></label>
+          <label
+            ><span>Endereço de entrega</span
+            ><input name="address" type="text" required
+          /></label>
+          <label
+            ><span>Observações</span><textarea name="notes" rows="3"></textarea>
+          </label>
+          <div class="checkout-actions">
+            <button type="submit" class="btn">Gerar Pedido</button>
+            <button
+              type="button"
+              class="btn-outline dark"
+              onclick="checkoutWhatsApp()"
+            >
+              Enviar por WhatsApp
+            </button>
+            <button
+              type="button"
+              class="ghost-btn danger"
+              onclick="clearCart()"
+            >
+              Limpar
+            </button>
+          </div>
+          <p id="checkout-feedback" class="form-feedback"></p>
+        </form>
+      </div>
+
+      <footer id="contato">
+        <div class="container footer-grid">
+          <div>
+            <h3>PackLux</h3>
+            <p>Embalagens personalizadas com operação comercial integrada.</p>
+          </div>
+          <div>
+            <strong>Contato</strong>
+            <p>WhatsApp: (41) 99547-3614</p>
+            <p>E-mail: comercial@packlux.com.br</p>
+          </div>
+          <div>
+            <strong>Uso</strong>
+            <p>
+              Protótipo funcional em front-end com persistência local no
+              navegador.
+            </p>
+          </div>
+        </div>
+      </footer>
+      <script src="script.js" defer></script>
+    </main>
+  </body>
+</html>
